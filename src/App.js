@@ -12,8 +12,8 @@ const locationIcon = new L.Icon({
 });
 
 // Backend URL
-const backendURL = "https://ai-disaster-backend-1.onrender.com";
-// For deployment: const backendURL = "https://ai-disaster-assistant-2.onrender.com";
+const backendURL = "https://ai-disaster-backend-2.onrender.com";
+// For deployment: const backendURL = "https://ai-disaster-backend-2.onrender.com";
 
 function App() {
   const [messages, setMessages] = useState([]);

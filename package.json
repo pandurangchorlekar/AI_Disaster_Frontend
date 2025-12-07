@@ -17,7 +17,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
-  "proxy": "https://ai-disaster-assistant-2.onrender.com",
+  "proxy": "https://ai-disaster-backend-1.onrender.com",
   "eslintConfig": {
     "extends": [
       "react-app",
